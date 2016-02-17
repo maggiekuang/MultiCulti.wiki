@@ -12,3 +12,6 @@ https://github.com/PeterLos/IndividueelPeter
 
 # Furgale Gallent 0864297
 https://github.com/0864297/Psych/issues
+
+# Rodion de Jonge 0831686
+https://github.com/rodionn/Ubipsych/wiki
