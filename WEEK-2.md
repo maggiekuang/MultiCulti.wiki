@@ -25,5 +25,24 @@ opleveren op een test.
 # ANALYSEREN
 
 # ONTWERPEN
+Om een beter beeld te krijgen van het gekozen probleem, gaan wij als team beschrijven wat de begin- en doelsituatie is. 
+
+**Beginsituatie:** Een student die huiswerk heeft en ongemotiveerd raakt aan het einde van zijn spanningsboog. 
+
+**Doelsituatie:** Je wilt de student aan het einde van zijn spanningsboog opnieuw energizen om weer hetzelfde taak te hervatten zodat diegene zijn taak kan voltooien.
+
+Daarnaast heeft ieder teamlid een eigen stroomdiagram gemaakt en met elkaar vergeleken hoe we vanaf het begin naar het doel kan komen. Nadat we met elkaar hebben vergeleken zijn we tot dit stroomdiagram uitgekomen: 
+![Stroomdiagram](https://scontent-amt2-1.xx.fbcdn.net/hphotos-xap1/t31.0-8/12983234_1038734609552962_822430482565376205_o.jpg)
+
+Hierbij heeft ieder teamlid een **aanname** gedaan:
+
+**Maggie**
+- zit aan einde van zijn/haar spanningsboog en raakt ongemotiveerd; afleiding zoeken door naar buiten te gaan en afspreken met vrienden. Hierdoor laat hij/zij het huiswerk zitten.
+- gaat afleiding zoeken door een energizer uit te voeren. Hierdoor krijgt hij/zij weer motivatie en gaat verder met zijn huiswerk. 
+
+**Testomschrijving:** Bij de test wordt een student geobserveerd om te kijken wat voor gedrag diegene toont nadat hij op het einde zit van zijn spanningsboog. 
+
+**DE REST NOG AANVULLEN AUB.**
+
 
 # PROTOTYPE
