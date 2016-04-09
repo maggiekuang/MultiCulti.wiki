@@ -7,6 +7,16 @@ Daarna heeft Roland een schets gemaakt van een Q Edison om te laten zien wat mee
 
 ![Schets met basiselementen](https://scontent-amt2-1.xx.fbcdn.net/hphotos-xap1/v/t1.0-9/10533419_1131590150185593_2772599239010317862_n.jpg?oh=5dfe16bea0571c39fee016ae3fe9a192&oe=57824487)
 
+**Reliability:** als een opdracht/test constant hetzelfde resultaten oplevert.
+**Inter Rater Reliability:** als twee personen met hetzelfde resultaten komen door hetzelfde opdracht/test uit te voeren.
+**Test-Retest Reliability:** als een opdracht/test telkens hetzelfde resultaten oplevert.
+**Validity:** als een opdracht/test nauwkeurig meet wat het verondersteld heeft om te meten.
+**Construct Validity:** of een opdracht/test meet wat het hoort te meten.
+**Assessment Bias:** als verschillende groepen van mensen constant verschillende resultaten
+opleveren op een test.
+
+![Schets gedragsexperiment](https://scontent-amt2-1.xx.fbcdn.net/hphotos-xfa1/t31.0-8/13002553_1170362322975042_6745906358614285236_o.jpg)
+
 # ANALYSEREN
 
 # ONTWERPEN
