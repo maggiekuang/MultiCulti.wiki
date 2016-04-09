@@ -1,1 +1,0 @@
-[ANALYSE VIDEO TOEPASBAARHEID MENSELIJKE MAAT OP Q EDISON](https://www.youtube.com/watch?v=QOdhzFiSRfc&feature=youtu.be)
