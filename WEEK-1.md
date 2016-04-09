@@ -30,8 +30,65 @@ VIDEO: [Controlled experiment met Q Edison](https://www.youtube.com/watch?v=Pkdc
 **Conclusie**
 Q Edison functioneert beter op hetzelfde materiaal, zoals houten ondergrond en afbakening dan twee verschillende materialen. Het is dus afhankelijk van de ondergrond waarop de Q Edison zich bevindt. Zoals gezien in eerste video waarbij de test is uitgevoerd met twee verschillende materialen(zijdeglans ondergrond en kunststof afbakening) en tweede video op hetzelfde materiaal(houten ondergrond en afbakening)
 
-
 # ANALYSEREN
+Bij het analyseren moest ieder teamlid vijf aspecten beschrijven waarin menselijke maat niet van toepassing is en vijf die wel van toepassing zijn op Q Edison. Door eerst te bedenken wat voor aspecten er allemaal zijn, konden we daarna brainstormen en bepalen welke aspect we willen inzetten als team. 
+
+**Furgale: niet van toepassing**
+1. Besluiten nemen
+2. Vertonen van emoties 
+3. Ruiken
+4. Proeven
+5. Leren 
+6. Pijn hebben
+
+**Wel van toepassing**
+1. Positie bepalen
+2. Opdrachten uitvoeren
+3. Registreren van licht
+4. Warmte/Kou aanvoelen
+5. Fysieke ruimte waarnemen
+
+**Maggie: niet van toepassing**
+1. emoties waarnemen
+2. gevaarherkenning
+3. zich anticiperen in situatie
+4. besef van realiteit
+5. richtingsgevoel
+
+**Wel van toepassing**
+1. Communiceren
+2. aanraken van objecten
+3. route volgen
+4. uitwijken
+5. geheugen
+
+**Rodion: niet van toepassing**
+(nog toevoegen!)
+
+**Wel van toepassing**
+(nog toevoegen!)
+
+**Peter: niet van toepassing**
+(nog toevoegen!)
+
+**Wel van toepassing**
+(nog toevoegen!)
+
+**Ajay: niet van toepassing**
+(nog toevoegen!)
+
+**Wel van toepassing**
+(nog toevoegen!)
+
+**Roland: niet van toepassing**
+(nog toevoegen!)
+
+**Wel van toepassing**
+(nog toevoegen!)
+
+We willen tijdens de volgende ontwerp cyclus graag richten op waarnemen. Hierdoor willen wij erachter komen hoe wij de concentratie cyclus kunnen meten/registreren door middel van sensoren. Hieruit kunnen wij afleiden wanneer een student niet meer geconcentreerd is om huiswerk te maken. Wat voor gedrag vertonen de studenten als ze niet meer kunnen concentreren en afgeleid raken? 
+Hierbij willen wij een vermogen toepassen waarbij het kan leren, doordat hij de concentratie cyclus van een student heeft geregistreerd. Kan dit systeem informatie opslaan door grenzen te stellen aan de geregistreerde informatie en voor volgend keer hierop reageren/aanpassen. 
+
 
 # ONTWERPEN
 
