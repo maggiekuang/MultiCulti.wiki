@@ -25,7 +25,7 @@ Hoe zal dit een ‘fair test’ zijn? Elementen zoals de materialen(hout, kunsts
 Test 1: Q Edison reageert langzamer tot niet als hij bij afbakening(kunststof) aankomt en functioneert stroef op een zijdeglans ondergrond.
 Test 2: Q Edison reageert als hij bij afbakening (hout) aankomt en stoot zich niet tegen afbakening aan. Daarnaast functioneert hij snel op een houten ondergrond. 
 
-(VIDEO: STAAT OP GITHUB!!)
+VIDEO: [Controlled experiment met Q Edison](https://www.youtube.com/watch?v=Pkdcnmx1vCI)
 
 **Conclusie**
 Q Edison functioneert beter op hetzelfde materiaal, zoals houten ondergrond en afbakening dan twee verschillende materialen. Het is dus afhankelijk van de ondergrond waarop de Q Edison zich bevindt. Zoals gezien in eerste video waarbij de test is uitgevoerd met twee verschillende materialen(zijdeglans ondergrond en kunststof afbakening) en tweede video op hetzelfde materiaal(houten ondergrond en afbakening)
