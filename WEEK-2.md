@@ -63,3 +63,25 @@ Hierbij heeft ieder teamlid een **aanname** gedaan:
 
 
 # PROTOTYPE
+Arduino code om ledlamp te laten knipperen
+![Arduino Code Ledlamp laten knipperen](https://scontent-amt2-1.xx.fbcdn.net/hphotos-xpf1/t31.0-8/12984047_1039336016159488_9955699351645226_o.jpg)
+
+**Wat zou je nodig hebben om de LEDs op de Q Edison en Arduino synchroon te laten knipperen? **
+- een lichtsensor waarop allebei de apparaten reageren om tegelijk te starten.
+- een timer om beide apparaten tegelijk te starten.
+- bewegingssensor. als er in de buurt komt of beweegt, gaan beide lampen aan.
+- geluidsensor waar beide apparaten hierop reageren en beide lampen gaan knipperen. 
+- infrarood sensor waarbij beide apparaten warmte gaat opnemen en daarna tegelijk starten.
+
+**Overeenkomsten Q Edison en Arduino:**
+- progammeren via laptop
+- intern geheugen om info te onthouden(programma’s)
+- je kan van alles bouwen
+
+**Verschillen Q Edison en Arduino: **
+- Q Edison is eenvoudiger qua gebruik (plaatjes plaatsen), arduino ingewikkelder doordat je via javascript moet programmeren.
+- Bij arduino heb je altijd andere onderdelen nodig om te laten werken, terwijl Q Edison al aantal functies beschikt.
+- Q Edison is beperkt met aantal sensoren, terwijl je met arduino sensoren kan uitbreiden
+
+**Als team: In welke situatie kies je voor een Q Edison, in welke voor een Arduino-gebaseerde oplossing?**
+Uit onze ervaringen met Q Edison en de voorkennis die wij hebben gekregen tijdens het gebruiken van dit object, zullen we dit gebruiken voor makkelijke en snelle testresultaten doordat dit makkelijk te programmeren is. Daarnaast beschikt het apparaat al aantal functies, zoals ledlampjes en sensoren. Bovendien heeft Q Edison een beperkt aantal sensoren, waardoor het gebruik eenvoudiger is. Voor een iets ingewikkelder prototype zullen we toch voor een Arduino gaan, omdat het mogelijk is om losse elementen te kopen voor Arduino (wat bij Q Edison mist). Hierbij kan je de prototype uitbreiden en talloze keuze hebt aan sensoren etc. 
