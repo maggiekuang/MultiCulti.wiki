@@ -170,6 +170,7 @@ De Q Edison kan geluid maken, licht afgeven en rond rijden.
 De Edison kan input ontvangen d.m.v barcodes, software en een kabel. 
 
 **Welke waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Edison? Elke student minstens 5.**
+
 **Maggie:**
 - informatie doorgeven aan een student, zoals wanneer hij pauze heeft door geluid te maken en licht af te geven.
 muziek afspelen als op een gestelde tijd voor een student. 
