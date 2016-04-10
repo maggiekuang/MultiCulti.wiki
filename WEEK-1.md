@@ -98,7 +98,7 @@ Bij het analyseren moest ieder teamlid vijf aspecten beschrijven waarin menselij
 - (nog toevoegen!)
 
 We willen tijdens de volgende ontwerp cyclus graag richten op perceptie(waarnemen). Hierdoor willen wij erachter komen hoe wij de concentratie cyclus kunnen meten/registreren door middel van sensorische input. Hieruit kunnen wij afleiden wanneer een student niet meer geconcentreerd is om huiswerk te maken. Wat voor gedrag vertonen de studenten als ze niet meer kunnen concentreren en afgeleid raken? 
-Hierbij willen wij een vermogen toepassen waarbij het kan leren, doordat hij de concentratie cyclus van een student heeft geregistreerd. Kan dit systeem informatie opslaan door grenzen te stellen aan de geregistreerde informatie en voor volgend keer hierop reageren/aanpassen. 
+Hierbij willen wij een vermogend toepassen waarbij het kan leren, doordat hij de concentratie cyclus van een student heeft geregistreerd. Kan dit systeem informatie opslaan door grenzen te stellen aan de geregistreerde informatie en voor volgend keer hierop reageren/aanpassen voor de student. De gewaarwording hierin is dat een student voor het eerst daadwerkelijk aan zijn of haar concentratieprobleem kan werken.
 
 [Video: Toepasbaarheid menselijke maat op Q Edison](https://www.youtube.com/watch?v=QOdhzFiSRfc&feature=youtu.be)
 
