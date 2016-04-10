@@ -194,7 +194,7 @@ muziek afspelen als op een gestelde tijd voor een student.
 - Licht afgeven —> zien 
 - Rijden —> voelen (bv. honger gevoel is weg)
 
-**Wat zijn de beperkingen van de Q edison? **
+**Wat zijn de beperkingen van de Q edison?**
 Praten, alleen bepaalde signalen interpreteren, gehackt worden, geen emotie, werkt op beperkte energie. 
 
 **Welke gedragingen kun je niet uitlokken met een Q edison? Waarom niet? Elk student tenminste 5.**
