@@ -6,7 +6,9 @@ Om te kijken met welke variabelen we in ons concept rekening moeten houden, hebb
 We hebben de testen opgenomen en versneld geüpload. De links naar deze video's zijn hieronder te vinden;
 
 [Test 1](https://www.youtube.com/watch?v=clRsFR8Xztg)
+
 [Test 2](https://www.youtube.com/watch?v=iAn15bGGkpU) 
+
 [Test 3](https://youtu.be/0uCxLh6wLBQ) 
 
 **Resultaten:**
@@ -61,12 +63,15 @@ Door het vinden van concepten die te maken hebben met dat van ons, kunnen we erv
 Omdat ons concept bewust moet zijn of de student aan het werk is, willen wij gebruik gaan maken van een bewegingssensor. De bewegingssensor werkt als een indicator of de student achter zijn bureau zit aan zijn huiswerk. Als dit het geval is kan het product zich activeren aan de hand van de bewegingssensor.
 
 **Wat heb je nodig om de sensor te laten werken?**
+
 Niet onbelangrijk om de sensor te laten werken is de sensor zelf, en het correct aansluiten van de sensor op de arduino. Wat we verder nodig hebben is een toegevoegde functie die geactiveerd wordt met de sensor. De bewegingssensor is namelijk compleet nutteloos als er geen reactie is op de beweging.
 
 **Hoe weet je dat de sensor werkt?**
+
 Onze testopstelling verbindt de bewegingssensor met een LED lampje. Wanneer de bewegingssensor de beweging opvangt, dan zou het lampje moeten gaan branden. Op deze manier weten we of de sensor correct werkt.
 
 **Wat is een alternatief, als je het niet aan de praat krijgt?**
+
 Omdat we ook gebruik willen maken van aanraking, is een mogelijk alternatief een druk-sensor. Deze zou moeten aanvoelen of het product wordt aangeraakt en hier reactie op moeten geven. De druk-sensor zou dus ook gebruikt kunnen worden voor het activeren van het product; wordt er een aanraking geconstateerd, dan start het “studeer-programma” van ons product.
 
 We hebben de sensor uiteindelijk aan de praat gekregen, en dus geen gebruik hoeven te maken van een alternatief. De bewegingssensor activeert de aangegeven functie; ons concept kan dus reageren op beweging.
