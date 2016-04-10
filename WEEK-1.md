@@ -143,7 +143,16 @@ Daarna heeft ieder teamlid weer vijf test-flows bedacht om te bedenken hoe we on
 (toevoegen!)
 
 **Furgale:**
-(toevoegen!)
+- Ladderen. De student wordt een aantal vragen gesteld over zijn manier van huiswerk maken 
+- Observatie. De student wordt geobserveerd tijdens het maken van huiswerk 
+- Probes creëren. Er worden een aantal opdrachten geformeerd die de student dan gaat maken 
+- Enquêtes. De student vult een aantal vragen in omtrent het maken van zijn huiswerk 
+- Focusgroep. Geen groep studenten gaat samen zitten om te vertellen hoe zij hun huiswerk maken 
+- Huiswerk dagboek. De studenten vullen een dagboek in hoe zij hun huiswerk in maken. 
+- Experimenten opzetten. Een aantal opdrachten maken die betrekking hebben op het maken van huiswerk.
+- Interviewen. De studenten vragen hoe zij het maken van huiswerk ervaren
+- Superhelden. Een scenario maken waarin de student gevraagd wordt hoe zijn superheld zijn huiswerk zou maken 
+- Customer journey.
 
 We hadden besloten om een te experimenteren door verschillende scenario’s erbij te bedenken, zodat we voor volgend cyclus het concept kan verfijnen. Hieruit willen wij **experimenten gaan uitvoeren** door volgende stappen toe te passen:
 - Vragen stellen aan doelgroep (opgestelde vragen)
