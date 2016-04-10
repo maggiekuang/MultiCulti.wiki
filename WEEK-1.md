@@ -118,7 +118,8 @@ Dit zijn de geselecteerde vragen:
 **Doelgroep:** studenten die moeite hebben met het starten van hun huiswerk.
 
 **Huidige situatie:** Studenten worden te snel afgeleid door hun omgeving, waardoor ze vaak een probleem hebben met het starten van hun huiswerk. Om de zoveel tijd kijken zij op de smartphone of er leuke plannen zijn, televisie die aan staat, worden gestoord door hun broertje/zusje enz. Kortom er zijn andere leuke dingen te doen dan het huiswerk maken. Ze willen dus liever hun plannen niet mislopen en achterstand lopen. 
-Gewenste situatie: Studenten die een balans kunnen vinden tussen huiswerk maken en te relaxen. Hierdoor wordt hun stressniveau omlaag gehouden en weinig achterstand oplopen.
+
+**Gewenste situatie:** Studenten die een balans kunnen vinden tussen huiswerk maken en te relaxen. Hierdoor wordt hun stressniveau omlaag gehouden en weinig achterstand oplopen.
 
 Daarna heeft ieder teamlid weer vijf test-flows bedacht om te bedenken hoe we ons concept willen testen door veel inzichten op te doen en hierdoor het concept aan te scherpen of aan te passen. Op dit manier kunnen wij een betekenisvol concept opleveren door gedetailleerd te zijn tijdens het gehele ontwerpproces. 
 
