@@ -32,6 +32,8 @@ Maak inzichtelijk met behulp van schetsen het verschil tussen gewaarwording / pe
 
 **Cognitie:** Omgaan met kennis(cognitie) en interpreteren van kennis; het vermogen om nieuwe dingen te leren; behoren alle psychologische processen waarmee mensen waarnemen, informatie verwerken etc.
 
+![Werkzaamheden van dit les. Schetsen](https://scontent-amt2-1.xx.fbcdn.net/hphotos-xpl1/v/t1.0-9/12745667_1131689950175613_1612251000912244286_n.jpg?oh=64cf80fc04fadac017cc0afe3557d3bf&oe=57BAEBBC)
+
 ![Schets verschil tussen gewaarwording, perceptie en cognitie](https://scontent-amt2-1.xx.fbcdn.net/hphotos-xta1/v/t1.0-9/12717527_1131689956842279_31616007831004374_n.jpg?oh=fd64bbcb33f92253438d2f5293f801b0&oe=5772D443)
 
 **Bespreek met je team wat moet worden verstaan onder een Cognitief-model en een Mentaal-Model.**
