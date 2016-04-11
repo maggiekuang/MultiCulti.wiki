@@ -57,11 +57,11 @@ Lumi maakt gebruik van een lichtbron waarbij je je hand op het object moet legge
 Lumi zal een toegevoegde waarde hebben in onze dagelijks leven door mensen beter te laten concentreren door hun spanningsboog te verlengen en de gebruikers in een workflow te brengen. Veel mensen zullen vele momenten hebben waarbij ze niet altijd kunnen focussen, terwijl het cruciaal kan zijn voor hun werk. Hierbij zal Lumi de gebruikers helpen om de concentratievermogen te verbeteren. 
 
 **The ladder of enchantment**
-- Augmentation –
+- Augmentation – De data wordt digitaal opgeslagen.
 - Personalization – Lumi is gekoppeld aan de agenda van de gebruiker en weet zodoende wie de gebruiker is 
-- Socialization – 
+- Socialization –  De app maakt gebruik van de agenda van de gebruiker door gebruik te maken van een hashtag.
 - Gamification – Door met de student een spel te spelen wordt de spanningsboog verbetert 
-- Story-fication – 
+- Story-fication –  De succes verhalen van de werking van lumi kunnen worden gedeeld met andere gebruikers. 
 
 # PROTOTYPE
 ![Coderen](https://scontent-amt2-1.xx.fbcdn.net/hphotos-xft1/t31.0-8/12998418_1041151662644590_541140952367733952_o.jpg)
