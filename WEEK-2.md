@@ -67,10 +67,22 @@ Hierbij heeft ieder teamlid een **aanname** gedaan:
 - zit aan einde van zijn/haar spanningsboog en raakt ongemotiveerd; afleiding zoeken door naar buiten te gaan en afspreken met vrienden. Hierdoor laat hij/zij het huiswerk zitten.
 - gaat afleiding zoeken door een energizer uit te voeren. Hierdoor krijgt hij/zij weer motivatie en gaat verder met zijn huiswerk. 
 
-**Testomschrijving:** Bij de test wordt een student geobserveerd om te kijken wat voor gedrag diegene toont nadat hij op het einde zit van zijn spanningsboog. 
+**Testomschrijving:** Bij de test wordt een student geobserveerd om te kijken wat voor gedrag diegene toont nadat hij op het einde zit van zijn spanningsboog.
 
-**DE REST NOG AANVULLEN AUB.**
+**Furgale**
+- zit aan einde van zijn spanningsboog en gaat gamen of gaat naar buiten om foto’s te maken . Hierdoor laat hij/zij het huiswerk zitten.
+- gaat 20 x opdrukken. Hierdoor krijgt hij/zij weer motivatie en gaat verder met zijn huiswerk. 
 
+**Roland**
+- Student raakt tijdens het studeren afgeleid en dwaalt af op zijn computer naar het voor hem veel interessante internet.
+- Door middel van een energizer word de student zijn focus weer naar het huiswerk geleid, waardoor hij van zijn internet behoefte word afgehaald en weer verder zijn huiswerk maakt.
+
+**Rodion**
+
+**Peter**
+
+**Ajay**
+ 
 
 # PROTOTYPE
 Arduino code om ledlamp te laten knipperen
