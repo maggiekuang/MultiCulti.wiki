@@ -135,7 +135,11 @@ Daarna heeft ieder teamlid weer vijf test-flows bedacht om te bedenken hoe we on
 
 
 **Rodion:**
-(toevoegen!)
+- Focus groep	
+- Laddering interview.
+- Observatie. Ga naar de bibliotheek en bestudeer hoe mensen bezig zijn met hun werk. Let op hun gezichtsuitdrukkingen, wanneer zij afwezig zijn/afgeleid.
+- Huiswerk dagboek. Een student heeft een dagboek gekregen waar hij zijn gedachten en emoties noteert waardeer hij/zij aan hun huiswerk zit. Als de student begint met huiswerk maken, waneer hij even afgeleid is, wanneer een taak volbracht is.
+- Experiment. Een student in een testomgeving die zijn eigen huiswerk moet maken. Varieer met licht/geluid. pauzes.
 
 **Peter:**
 (toevoegen!)
