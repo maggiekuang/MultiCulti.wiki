@@ -64,4 +64,4 @@ Lumi zal een toegevoegde waarde hebben in onze dagelijks leven door mensen beter
 - Story-fication – 
 
 # PROTOTYPE
-CODES VAN LUMI PROTOTYPE --> SCREENSHOTS VAN CODERINGEN
+![Coderen](https://scontent-amt2-1.xx.fbcdn.net/hphotos-xft1/t31.0-8/12998418_1041151662644590_541140952367733952_o.jpg)
