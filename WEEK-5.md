@@ -31,6 +31,8 @@
 **Baseer je argumentatie op inzichten afkomstig van de besproken methodieken om ToM bij kinderen en jongvolwassenen te testen: False Belief Tasks /ToM Stories /Mind in Eye (Interpretation) Tasks /Heider-Simmel (like) animations /Faux pas**
 
 # ONTWERPEN
+### HET CONCEPT 
+Lumi stimuleert de gebruiker bij het verlengen van zijn spanningsboog. Als de concentratiecyclus van de gebruiker wordt gestart, zal Lumi het registreren en de gebruiker helpen om zijn concentratievermogen te verbeteren door diegene met gamification in de workflow te brengen. Zo kijkt Lumi in de agenda van de gebruiker wat voor taken diegene heeft en zal hiervoor worden uitgenodigd om een spel te spelen. Tijdens de taken zal de student blijvend in de gaten worden gehouden en als de student ongeconcentreerd gedrag vertoond zal Lumi een suggestie te doen om te ontspannen. Dankzij machine learning kan Lumi beter de concentratie cyclus inschatten en hierdoor de spanningsboog verlengen. 
 
 ### 7 ABILITIES OF AN ENCHANTED OBJECT
 **Glanceability**
