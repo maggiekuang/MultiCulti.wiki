@@ -78,6 +78,8 @@ Door het vinden van concepten die te maken hebben met dat van ons, kunnen we erv
 # PROTOTYPE
 Omdat ons concept bewust moet zijn of de student aan het werk is, willen wij gebruik gaan maken van een bewegingssensor. De bewegingssensor werkt als een indicator of de student achter zijn bureau zit aan zijn huiswerk. Als dit het geval is kan het product zich activeren aan de hand van de bewegingssensor.
 
+![Prototype](https://scontent-amt2-1.xx.fbcdn.net/hphotos-xpf1/v/t1.0-9/13001197_1171338986210709_6660231427473099213_n.jpg?oh=15e9ae72c58af3fe21fa25b9b2d0877c&oe=57728E9E)
+
 **Wat heb je nodig om de sensor te laten werken?**
 
 Niet onbelangrijk om de sensor te laten werken is de sensor zelf, en het correct aansluiten van de sensor op de arduino. Wat we verder nodig hebben is een toegevoegde functie die geactiveerd wordt met de sensor. De bewegingssensor is namelijk compleet nutteloos als er geen reactie is op de beweging.
