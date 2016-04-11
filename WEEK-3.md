@@ -36,7 +36,6 @@ _Geluid_ - De student gaf aan het fijner te vinden om met muziek in te werken, o
 
 _Licht_ - De studenten vonden het fijner om met een feller beeldscherm te werken. De lage felheid was afleidend, omdat de student beter zijn best moest doen om te zien wat er op het beeldscherm stond. Ook werd de student sneller afgeleidt, omdat een lagere felheid zorgde dat de focus op het beeldscherm minder was.
 
-
 # ANALYSEREN
 Omdat er ook naar communicatie gekeken moet worden voor een concept, met welk zintuig dit ook gebeurt, hebben we naar de volgende case of Github gekeken. We hebben de vragen gepakt en hier antwoord op gegeven. Hierbij hebben we de probleemstelling even losgelaten, in de hoop om op nieuwe inzichten te komen via de gegeven antwoorden.
 
