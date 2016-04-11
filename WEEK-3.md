@@ -1,4 +1,21 @@
 # TEST
+
+**Facts/Theory**:
+
+  **Hypothese**: Temperatuur, geluid en licht zullen van invloed zijn op de spanningsboog van een student.
+
+** Independent variable: Wat wordt er opzettelijk veranderd?**
+- Temperatuur (met en zonder jas)
+- Licht (felheid van beeldscherm laptop: hoog en laag) - Geluid (muziek en geen muziek)
+
+**Dependent variable: Wat gaat er op die verandering reageren?**
+- Concentratievermogen (afgeleid of niet)
+
+**Constant:**
+- Tijd (10 minuten)
+- Locatie
+- Het soort werk
+
 Om te kijken met welke variabelen we in ons concept rekening moeten houden, hebben we getest hoe deze variabelen invloed hebben op de spanningsboog van de student. De onderzochte variabelen zijn temperatuur, licht en geluid.
 
 **Testopstelling:** Om deze variabelen te testen hebben we een testopstelling opgezet, waarin twee studenten met verschillende variabelen aan hun huiswerk gaan. De studenten zullen twee maal tien minuten aan hun werk zitten. De eerste tien minuten werkt de student zonder jas ( temperatuur), zonder muziek in de oordopjes (geluid), en met een lage beeldscherm felheid (licht). De tweede tien minuten trekt de student zijn jas aan, speelt hij muziek door zijn oordopjes en zet hij de felheid van zijn beeldscherm hoog.
