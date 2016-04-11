@@ -22,6 +22,14 @@ opleveren op een test.
 
 ![Schets gedragsexperiment](https://scontent-amt2-1.xx.fbcdn.net/hphotos-xfa1/t31.0-8/13002553_1170362322975042_6745906358614285236_o.jpg)
 
+Foto's: Brainstormsessie
+![Brainstormsessie](https://scontent-amt2-1.xx.fbcdn.net/hphotos-xfp1/v/t1.0-9/12717341_1131620293515912_4111783250482694683_n.jpg?oh=16946506d338427ef13f88820a5ffaf3&oe=57BD32F2)
+
+![brainstormsessie1](https://scontent-amt2-1.xx.fbcdn.net/hphotos-xfp1/v/t1.0-9/12728800_1131620243515917_6338111144696328141_n.jpg?oh=780de53f9e7c3a79733439e7901d99fb&oe=577F1979) 
+
+![brainstormsessie2](https://scontent-amt2-1.xx.fbcdn.net/hphotos-xtp1/v/t1.0-9/12718180_1131620236849251_974094303996299807_n.jpg?oh=c6e0c17c266b073229d213f380b66e6b&oe=577D3209)
+
+Om tot een echt concept(product prototype) te komen, hebben wij een brainstormsessie gehouden. Hierbij hebben we eerst problemen van een student in kaart gebracht en daarna oplossingen bedacht om hoe we een student kan helpen als hij aan het einde van zijn spanningsboog zit. We hadden besloten om op een energizer te richten, omdat een student zal relaxen om weer verder aan zijn taak te gaan. Zo hebben wij een pongspel bedacht als energizer. Door dit spel te spelen als energizer en verschillende kleuren(licht) te gebruiken, zal dit een ondersteuning zijn voor een student. Maar we zullen nog dit concept uitbreiden.
 
 # ANALYSEREN
 Maak inzichtelijk met behulp van schetsen het verschil tussen gewaarwording / perceptie & cognitie. Doe dit aan de hand van concrete voorbeelden.
