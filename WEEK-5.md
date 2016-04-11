@@ -17,11 +17,13 @@
 - -voer tekst-
 - -voer tekst-
 
-**Testopstelling**: 
+**Testopstelling**: -voer tekst-
 
 **Resultaten**
+-voer tekst-
 
 **Conclusie**
+-voer tekst-
 
 # ANALYSEREN
 **Bespreek met je team het verschil tussen de begrippen Empathie en de Theorie of Mind (ToM). Is er in de BuzzFeed video sprake van ToM en/of Empathie?**
@@ -29,6 +31,7 @@
 **Baseer je argumentatie op inzichten afkomstig van de besproken methodieken om ToM bij kinderen en jongvolwassenen te testen: False Belief Tasks /ToM Stories /Mind in Eye (Interpretation) Tasks /Heider-Simmel (like) animations /Faux pas**
 
 # ONTWERPEN
+
 ### 7 ABILITIES OF AN ENCHANTED OBJECT
 **Glanceability**
 Lumi trekt de aandacht van de gebruiker door pulserende lichtbron. 
@@ -50,6 +53,13 @@ Lumi maakt gebruik van een lichtbron waarbij je je hand op het object moet legge
 
 **Loveability**
 Lumi zal een toegevoegde waarde hebben in onze dagelijks leven door mensen beter te laten concentreren door hun spanningsboog te verlengen en de gebruikers in een workflow te brengen. Veel mensen zullen vele momenten hebben waarbij ze niet altijd kunnen focussen, terwijl het cruciaal kan zijn voor hun werk. Hierbij zal Lumi de gebruikers helpen om de concentratievermogen te verbeteren. 
+
+**The ladder of enchantment**
+- Augmentation –
+- Personalization – Lumi is gekoppeld aan de agenda van de gebruiker en weet zodoende wie de gebruiker is 
+- Socialization – 
+- Gamification – Door met de student een spel te spelen wordt de spanningsboog verbetert 
+- Story-fication – 
 
 # PROTOTYPE
 CODES VAN LUMI PROTOTYPE --> SCREENSHOTS VAN CODERINGEN
